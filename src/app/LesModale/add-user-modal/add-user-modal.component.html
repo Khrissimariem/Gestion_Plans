@@ -1,0 +1,33 @@
+<div >
+    
+    <input type="email" nz-input placeholder="Enter your Email " class="btn1" name="email" [(ngModel)]="email"/>
+    <input type="password" nz-input placeholder="Enter your Password"  class="btn1" name="mot_passe" [(ngModel)]="mot_passe"/>
+    <input type="text" nz-input placeholder="Enter your Nom"  class="btn1" name="nom" [(ngModel)]="nom"/>
+    <input type="text" nz-input placeholder="Enter your Structure" class="btn1" name="structure" [(ngModel)]="structure"/>
+    <button nz-button nz-dropdown [nzDropdownMenu]="menu4" class="bb1" (click)="GetAlRole()" [nzDropdownMenu]="menu4">
+       
+      {{ buttonText }}
+      
+    </button>
+    <nz-dropdown-menu #menu4="nzDropdownMenu">
+      <ul nz-menu>
+        <li nz-menu-item *ngFor="let item of liste_Role" (click)="selectOption(item)">{{item.libelle}}</li>
+       
+      </ul>
+    </nz-dropdown-menu>
+
+
+    <div class="f1">
+    <button nz-button nzType="primary" (click)="handleOk()" class="b2" >OK</button>
+    <button nz-button nzType="default" (click)="handleCancel()"class="b1">Annuler</button>
+  </div>
+  </div>
+  <nz-modal [(nzVisible)]="isVisible"
+  nzTitle="Modal Title"
+  nzCentred
+  (nzOnCancel)="handleCancel()"
+  (nzOnOk)="handleOk()"
+  
+>
+</nz-modal>
+`

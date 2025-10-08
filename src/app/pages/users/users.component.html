@@ -1,0 +1,46 @@
+<div>
+  <mat-form-field>
+    <mat-label>Filter</mat-label>
+    <input matInput (keyup)="applyFilter($event)" placeholder="Ex. ium" #input>
+  </mat-form-field>
+  <button type="button" class="btn btn-primary b2" (click)="showModalAdd()">Ajouter User</button>
+  
+    <table class="table" id="myTable">
+        <thead class="thead-blue ">
+          <tr>
+            <th scope="col"></th>
+            <th scope="col ">Nom</th>
+            <th scope="col">Email</th>
+            <th scope="col" >Mot De Passe</th>
+            <th scope="col" >Structure</th>
+            <th scope="col" >Role</th>
+            <th scope="col " class="text-center">Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor ="let item of pagedItems " >
+            <th scope="row"><img src="/images/image{{item.id}}.jpg" alt=""  class="profile-image"></th>
+            <th scope="row">{{item.nom}}</th>
+            <td>{{item.email}}</td>
+            <td>{{item.mot_passe}}</td>
+            <td>{{item.structure}}</td>
+            <td>{{item.role.libelle}}</td>
+            <td>
+              <button type="button" class="btn btn-primary b1" (click)="showModalUpdate(item)">Modifier</button>
+              <button type="button" class="btn btn-primary b11" (click)="showModalDelete(item)">Supprimer</button>
+                
+            </td>
+          </tr>
+        </tbody>
+      </table>
+      <pagination
+[totalItems]="nb"  
+[itemsPerPage]="itemsPerPage"
+[boundaryLinks]="true"
+[directionLinks]="true"
+[maxSize]="5"
+[(ngModel)]="currentPage"
+name="currentPage"
+(pageChanged)="pageChanged($event)"
+></pagination>
+</div>

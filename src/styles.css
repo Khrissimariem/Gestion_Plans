@@ -1,0 +1,20 @@
+/* You can add global styles to this file, and also import other style files */
+html, body { height: 100%; }
+body { mdisplay: flex;
+    justify-content: center; /* Centrer horizontalement */
+    align-items: center; /* Centrer verticalement */
+    height: 100vh; /* Hauteur de la fenêtre */
+    margin: 0; /* Retirer les marges par défaut */
+    background-color: #f3f3f3;
+    background-image:url("/images/image_background1.jpg");
+    background-size:cover ; /* L'image couvre tout l'écran */
+    background-position: center ;
+    background-repeat: no-repeat;
+    backdrop-filter:blur(3px) ;
+    
+ }
+ .cl {
+    background-color: #6b21a8; /* Code couleur violet */
+    color: white; /* Pour le texte lisible si nécessaire */
+  }
+ 

@@ -1,0 +1,30 @@
+<div class="wrapper">
+
+    <!-- Preloader -->
+    
+    <app-nav-bar></app-nav-bar>
+    <app-side-bar>
+      <a [routerLink]="['side']"></a>
+    </app-side-bar>
+    <div class="content-wrapper">
+        <!-- Content Header (Page header) -->
+        <div class="content-header">
+          <div class="container-fluid">
+            <div class="row mb-2">
+            
+            </div><!-- /.row -->
+          </div><!-- /.container-fluid -->
+        </div>
+        <!-- /.content-header -->
+    
+        <!-- Main content -->
+        <section class="content">
+          <div class="container-fluid">
+            <router-outlet></router-outlet>
+            </div>
+        </section >
+    </div>
+
+
+    <app-footer></app-footer>
+</div>

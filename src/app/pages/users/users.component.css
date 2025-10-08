@@ -1,0 +1,33 @@
+.thead-blue {
+    background-color: #007bff; /* Couleur bleu Bootstrap */
+    color: white; /* Texte en blanc pour contraste */
+  }
+  .profile-image {
+    width: 50px; /* Ajustez selon vos besoins */
+    height: 50px; /* Ajustez selon vos besoins */
+    border-radius: 50%; /* Pour un effet rond */
+    object-fit: cover; /* Pour s'assurer que l'image remplit bien l'espace */
+    border: 3px solid #d5ebd6; /* Ajoute une bordure */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Ombre autour de l'image */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .profile-image:hover {
+    transform: scale(1.1); /* Zoom au survol */
+    box-shadow: 0 8px 10px rgba(0, 0, 0, 0.3); /* Ombre plus prononcée */
+  }
+
+.b1{
+  margin-left: 10%;
+  position: relative;
+  
+}
+.b11{
+  margin-left:2%;
+}
+
+.b2{
+  margin-left:68%;
+ 
+ 
+}

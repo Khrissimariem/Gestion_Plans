@@ -1,0 +1,162 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "newProjectRoot": "projects",
+  "projects": {
+    "projet3": {
+      "projectType": "application",
+      "schematics": {
+        "@schematics/angular:component": {
+          "standalone": false
+        },
+        "@schematics/angular:directive": {
+          "standalone": false
+        },
+        "@schematics/angular:pipe": {
+          "standalone": false
+        }
+      },
+      "root": "",
+      "sourceRoot": "src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:application",
+          "options": {
+            "outputPath": "dist/projet3",
+            "index": "src/index.html",
+            "browser": "src/main.ts",
+            "polyfills": [
+              "zone.js"
+            ],
+            "tsConfig": "tsconfig.app.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public"
+              },
+              {
+                "glob": "**/*",
+                "input": "./node_modules/@ant-design/icons-angular/src/inline-svg/",
+                "output": "/assets/"
+              }
+            ],
+            "styles": [
+              "src/theme.less",
+              "src/styles.css",
+              "node_modules/plugins/fontawesome-free/css/all.min.css",
+              "node_modules/plugins/icheck-bootstrap/icheck-bootstrap.min.css",
+              "node_modules/dist/css/adminlte.min.css",
+              "node_modules/CssFiles/css1.css",
+              "node_modules/plugins/fontawesome-free/css/all.min.css",
+              "https://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css",
+              "node_modules/plugins/tempusdominus-bootstrap-4/css/tempusdominus-bootstrap-4.min.css",
+              "node_modules/plugins/icheck-bootstrap/icheck-bootstrap.min.css",
+              "node_modules/plugins/jqvmap/jqvmap.min.css",
+              "node_modules/dist/css/adminlte.min.css",
+              "node_modules/plugins/overlayScrollbars/css/OverlayScrollbars.min.css",
+              "node_modules/plugins/daterangepicker/daterangepicker.css",
+              "node_modules/plugins/summernote/summernote-bs4.min.css",
+              "node_modules/CssFiles/f1.css",
+              "node_modules/plugins/fontawesome-free/css/all.min.css",
+              "node_modules/plugins/icheck-bootstrap/icheck-bootstrap.min.css",
+              "node_modules/dist/css/adminlte.min.css"
+            ],
+            "scripts": [
+              "node_modules/plugins/jquery/jquery.min.js",
+              "node_modules//plugins/bootstrap/js/bootstrap.bundle.min.js",
+              "node_modules/dist/js/adminlte.min.js",
+              "node_modules/plugins/bootstrap/js/bootstrap.bundle.min.js",
+              "node_modules/plugins/chart.js/Chart.min.js",
+              "node_modules/plugins/sparklines/sparkline.js",
+              "node_modules/plugins/jqvmap/jquery.vmap.min.js",
+              "node_modules/plugins/jqvmap/maps/jquery.vmap.usa.js",
+              "node_modules/plugins/jquery-knob/jquery.knob.min.js",
+              "node_modules/plugins/moment/moment.min.js",
+              "node_modules/plugins/daterangepicker/daterangepicker.js",
+              "node_modules/plugins/tempusdominus-bootstrap-4/js/tempusdominus-bootstrap-4.min.js",
+              "node_modules/plugins/summernote/summernote-bs4.min.js",
+              "node_modules/plugins/overlayScrollbars/js/jquery.overlayScrollbars.min.js",
+              "node_modules/dist/js/adminlte.js",
+              "node_modules/dist/js/demo.js",
+              "node_modules/dist/js/pages/dashboard.js",
+              "node_modules/plugins/jquery/jquery.min.js",
+              "node_modules/plugins/bootstrap/js/bootstrap.bundle.min.js",
+              "node_modules/dist/js/adminlte.min.js",
+              "node_modules/jquery/dist/jquery.min.js"
+              
+
+
+            ],
+            "server": "src/main.server.ts",
+            "prerender": true,
+            "ssr": {
+              "entry": "server.ts"
+            }
+          },
+          "configurations": {
+            "production": {
+              "budgets": [
+                {
+                  "type": "initial",
+                  "maximumWarning": "500kB",
+                  "maximumError": "1MB"
+                },
+                {
+                  "type": "anyComponentStyle",
+                  "maximumWarning": "2kB",
+                  "maximumError": "4kB"
+                }
+              ],
+              "outputHashing": "all"
+            },
+            "development": {
+              "optimization": false,
+              "extractLicenses": false,
+              "sourceMap": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "configurations": {
+            "production": {
+              "buildTarget": "projet3:build:production"
+            },
+            "development": {
+              "buildTarget": "projet3:build:development"
+            }
+          },
+          "defaultConfiguration": "development"
+        },
+        "extract-i18n": {
+          "builder": "@angular-devkit/build-angular:extract-i18n"
+        },
+        "test": {
+          "builder": "@angular-devkit/build-angular:karma",
+          "options": {
+            "polyfills": [
+              "zone.js",
+              "zone.js/testing"
+            ],
+            "tsConfig": "tsconfig.spec.json",
+            "assets": [
+              {
+                "glob": "**/*",
+                "input": "public"
+              }
+            ],
+            "styles": [
+              "src/styles.css"
+            ],
+            "scripts": []
+          }
+        }
+      }
+    }
+  },
+  "cli": {
+    "analytics": "6bad379c-8b3f-4d25-9038-a7aded10c633"
+  }
+}

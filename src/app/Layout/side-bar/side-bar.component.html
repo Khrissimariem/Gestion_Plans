@@ -1,0 +1,57 @@
+<aside class="main-sidebar sidebar-dark-primary elevation-4  c1">
+    <!-- Brand Logo -->
+    <a  class="brand-link">
+      
+      <span class="brand-text font-weight-light "><b > Bienvenue à A.G.P.P.G</b> </span>
+    </a>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <!-- Sidebar user panel (optional) -->
+      <div class="user-panel mt-3 pb-3 mb-3 d-flex">
+        <div class="image">
+          <img src="/images/user_images/user.jpg" class="img-circle elevation-2" alt="User Image">
+        </div>
+        <div class="info">
+          <a  class="d-block" [routerLink]="['/dash/profile']">{{nom}}</a>
+        </div>
+      </div>
+
+      <!-- SidebarSearch Form -->
+      <div class="form-inline">
+        <div class="input-group" data-widget="sidebar-search">
+          <input class="form-control form-control-sidebar" type="search" placeholder="Search" aria-label="Search">
+          <div class="input-group-append">
+            <button class="btn btn-sidebar">
+              <i class="fas fa-search fa-fw"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar Menu -->
+      <nav class="mt-2">
+        <ul class="nav nav-pills nav-sidebar flex-column" data-widget="treeview" role="menu" data-accordion="false">
+          <!-- Add icons to the links using the .nav-icon class
+               with font-awesome or any other icon font library -->
+          <li class="nav-item menu-open">
+            <a  class="nav-link active text-center" [routerLink]="['users']">
+              <p >
+                <strong>Gestions des Utilisateurs </strong> 
+              </p>
+            </a>
+          </li>
+          <li class="nav-item menu-open">
+            <a  class="nav-link active text-center" [routerLink]="['roles']">
+              <p >
+                <strong>Gestions des Roles  </strong> 
+              </p>
+            </a>
+          </li>
+          
+        </ul>
+      </nav>
+      <!-- /.sidebar-menu -->
+    </div>
+    <!-- /.sidebar -->
+  </aside>
